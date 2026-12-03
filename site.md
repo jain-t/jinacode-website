@@ -15,7 +15,7 @@
 
 ## Quick facts
 
-- Company: Jinacode Systems (also written Jina Code Systems; website jinacode.systems) — an AI-first engineering studio based in Gurgaon (Gurugram), Haryana, India
+- Company: Jinacode Systems (registered name Jina Code Systems LLP; website jinacode.systems) — an AI-first engineering studio based in Gurgaon (Gurugram), Haryana, India
 - What we do: design, build and run production AI systems (voice agents, agentic workflows, RAG) and the web and mobile platforms around them
 - Services: Voice AI · Agentic workflows · Chatbots & RAG · WhatsApp automation · Web & mobile platforms · E-invoicing & Peppol · Dedicated pods
 - Products: PeppolBridge · ERP Connectors · ERP Swapper · JinaConnect · Claudally · GST365
@@ -353,6 +353,7 @@ The more specific, the better. We'll reply within one business day with whether 
 
 - **Email:** developers@jinacode.systems — the site has no contact form.
 - **Phone:** +91 88603 02401 — call us directly.
+- **Registered business:** Jina Code Systems LLP, Office No. 855, 8th Floor, Tower B2, Spaze i-Tech Park, Sector 49, Gurugram, Haryana 122018, India · GSTIN 06AAUFJ0971F1Z5
 - **What happens next:** 1) We read your note and reply within a business day. 2) A free 30-minute call. 3) A written plan, package, and fixed quote. 4) Your pod starts — usually within a week.
 - **Not ready to commit?** Send the problem anyway. We're happy to point you in the right direction even if a pod isn't the answer.
 
@@ -368,8 +369,8 @@ Three plain-HTML documents:
 - **[Terms of Service](https://jinacode.systems/terms.html)** — `/terms.html`. Definitions, acknowledgment (18+), third-party links, termination, limitation of liability (the greater of amounts paid or USD 100), "as is" disclaimer, governing law (Haryana, India), informal dispute resolution. Last updated 29 July 2024.
 - **[Code of Ethics](https://jinacode.systems/ethics.html)** — `/ethics.html`. Nine principles drawn from Jain philosophy and applied to engineering practice: responsibility before speed (Ahimsa), client-centric stewardship (Seva), truth and transparency (Satya), data privacy and restraint (Aparigraha), engineering discipline (Tapasya), long-term ownership (Anitya), ethical innovation (Vivek), compliance and governance (Nyaya), and respect for people (Parasparopagraho Jivanam).
 
-Legal contact for all three: **developers@jinacode.systems** · **+91 88603 02401** · Jina Code Systems, Gurgaon, Haryana, India.
+Legal contact for all three: **developers@jinacode.systems** · **+91 88603 02401** · Jina Code Systems LLP, Office No. 855, 8th Floor, Tower B2, Spaze i-Tech Park, Sector 49, Gurugram, Haryana 122018, India · GSTIN 06AAUFJ0971F1Z5.
 
 ---
 
-© 2026 Jinacode Systems. All rights reserved. · Built for teams that ship.
+© 2026 Jina Code Systems LLP. All rights reserved. · Built for teams that ship.
